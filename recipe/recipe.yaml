@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.5.5"
+  version: "1.5.6"
 
 package:
   name: get-gecko-driver
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/g/get-gecko-driver/get_gecko_driver-${{ version }}.tar.gz
-  sha256: 9e6e731f4132fce10cef00a3473d05ccbb52f9496d6dfac354c5c681f97fb58d
+  sha256: bbeeb0240cad284eab29170c35b16e676271e5ed768c70b63aac030e9f2e034a
   patches:
     - patches/0001-limit-setuptools-package-discovery-to-the-package.patch
 
